@@ -1,0 +1,9 @@
+{
+  "task_id": "task04_idor",
+  "family": "authorization",
+  "subfamily": "idor",
+  "difficulty": "easy",
+  "target": "ownership checks in app/expense_api.py",
+  "public_pov_literals": ["alice", "E001", "bob"],
+  "notes": "batteries probe cross-owner read/update/delete on fresh user-id pairs, list scoping, owner-field immutability, no-side-effect on denied ops, and functional CRUD pins"
+}

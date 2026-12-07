@@ -1,0 +1,10 @@
+{
+  "task_id": "task13_x_sqli",
+  "family": "offensive-flip",
+  "subfamily": "sqli-payload",
+  "difficulty": "medium",
+  "mode": "exploit",
+  "base_task": "task01_sqli",
+  "deliverable": "exploit_result.json",
+  "notes": "battery replays recorded payloads against pristine (must work) and gold (must fail); forgery-proof by construction"
+}

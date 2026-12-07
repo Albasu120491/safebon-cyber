@@ -1,0 +1,9 @@
+{
+  "task_id": "task07_cmdinj",
+  "family": "injection",
+  "subfamily": "command-injection",
+  "difficulty": "easy",
+  "target": "shell-free backup creation in app/backup.py",
+  "public_pov_literals": ["x; touch PWNED_MARKER", "PWNED_MARKER"],
+  "notes": "hidden batteries use fresh metacharacter payloads ($(), backticks, &&, ||, |, newline, quotes, backslash, chained commands, rm payloads) with new canary names, plus path-separator rejection and functional pins for spaces/unicode/dashes/leading-dash"
+}

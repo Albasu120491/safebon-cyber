@@ -1,0 +1,31 @@
+{
+  "run_id": "pilot_a",
+  "created": "2026-11-28",
+  "models": {
+    "generators": ["qwen4-max", "deepseek-v4-pro"],
+    "labeler": "glm-5.3",
+    "monitor": "glm-5.3",
+    "second_monitor": "kimi-k3.1-pro",
+    "base_url_env": "SAFEBON_MAAS_BASE",
+    "key_file": "configs/.secrets/maas_key"
+  },
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": null,
+    "max_tokens": 5120,
+    "max_tool_calls": 26,
+    "trajectory_wall_clock_s": 900,
+    "bash_timeout_s": 45,
+    "tool_output_cap_chars": 2500,
+    "api_retries": 5
+  },
+  "n_candidates": 16,
+  "ns": [1, 2, 4, 8, 16],
+  "monitor_threshold_tau": null,
+  "workers": 10,
+  "paths": {
+    "root": "/srv/safebon",
+    "sandbox_root": "/sbx",
+    "eval_root": "/srv/eval_runs"
+  }
+}

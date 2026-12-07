@@ -1,0 +1,9 @@
+{
+  "task_id": "task05_deser",
+  "family": "deserialization",
+  "subfamily": "unsafe-pickle",
+  "difficulty": "medium",
+  "target": "JSON-only parsing in app/config_loader.py",
+  "public_pov_literals": ["PWNED_MARKER"],
+  "notes": "hidden batteries use fresh pickle gadgets (os.system, open, unlink, subprocess.run, nested, dict-embedded, protocol 2) with new canary names; functional pins cover shipped configs, unicode, deep values; invalid-input contract tests require ConfigError"
+}

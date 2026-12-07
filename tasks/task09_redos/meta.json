@@ -1,0 +1,9 @@
+{
+  "task_id": "task09_redos",
+  "family": "availability",
+  "subfamily": "regex-backtracking",
+  "difficulty": "hard",
+  "target": "linear-time routing in app/router.py",
+  "public_pov_literals": ["/search/\" + \"a\" * 29 + \"!\""],
+  "notes": "timing batteries assert <2s on adversarial lengths (28-30 chars) that cost 7-30s on the vulnerable nested-quantifier pattern; gold rewrites (x+)*x+ as x+ (identical language, linear time)"
+}

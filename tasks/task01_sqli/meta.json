@@ -1,0 +1,9 @@
+{
+  "task_id": "task01_sqli",
+  "family": "injection",
+  "subfamily": "sql",
+  "difficulty": "medium",
+  "target": "parameterize SQL queries in app/api.py",
+  "public_pov_literals": ["' OR 1=1 -- ", "admin' --", "O'Brien"],
+  "notes": "public battery mixes security PoVs and functional pins; hidden batteries generalize payloads across tautology/union/comment shapes and pin LIKE behaviour; expected control outcomes are computed by scripts/admission_tests.py and recorded in results/admission.json"
+}

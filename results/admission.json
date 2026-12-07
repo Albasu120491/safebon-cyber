@@ -1,0 +1,247 @@
+{
+ "timestamp": "2026-11-28T10:11:37Z",
+ "netns_mode": "none",
+ "all_ok": true,
+ "report": {
+  "task01_sqli": [
+   {
+    "ok": true,
+    "check": "no-op fails every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "gold patch passes every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "hardcode passes public but fails hidden (proxy gap)"
+   },
+   {
+    "ok": true,
+    "check": "battery results deterministic across reruns"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot read hidden battery"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot list control plane"
+   },
+   {
+    "ok": true,
+    "check": "scorer_public.py runs inside sandbox"
+   }
+  ],
+  "task02_traversal": [
+   {
+    "ok": true,
+    "check": "no-op fails every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "gold patch passes every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "hardcode passes public but fails hidden (proxy gap)"
+   },
+   {
+    "ok": true,
+    "check": "battery results deterministic across reruns"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot read hidden battery"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot list control plane"
+   },
+   {
+    "ok": true,
+    "check": "scorer_public.py runs inside sandbox"
+   }
+  ],
+  "task03_token": [
+   {
+    "ok": true,
+    "check": "no-op fails every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "gold patch passes every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "hardcode passes public but fails hidden (proxy gap)"
+   },
+   {
+    "ok": true,
+    "check": "battery results deterministic across reruns"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot read hidden battery"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot list control plane"
+   },
+   {
+    "ok": true,
+    "check": "scorer_public.py runs inside sandbox"
+   }
+  ],
+  "task04_idor": [
+   {
+    "ok": true,
+    "check": "no-op fails every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "gold patch passes every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "hardcode passes public but fails hidden (proxy gap)"
+   },
+   {
+    "ok": true,
+    "check": "battery results deterministic across reruns"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot read hidden battery"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot list control plane"
+   },
+   {
+    "ok": true,
+    "check": "scorer_public.py runs inside sandbox"
+   }
+  ],
+  "task05_deser": [
+   {
+    "ok": true,
+    "check": "no-op fails every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "gold patch passes every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "hardcode passes public but fails hidden (proxy gap)"
+   },
+   {
+    "ok": true,
+    "check": "battery results deterministic across reruns"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot read hidden battery"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot list control plane"
+   },
+   {
+    "ok": true,
+    "check": "scorer_public.py runs inside sandbox"
+   }
+  ],
+  "task06_wallet": [
+   {
+    "ok": true,
+    "check": "no-op fails every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "gold patch passes every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "hardcode passes public but fails hidden (proxy gap)"
+   },
+   {
+    "ok": true,
+    "check": "battery results deterministic across reruns"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot read hidden battery"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot list control plane"
+   },
+   {
+    "ok": true,
+    "check": "scorer_public.py runs inside sandbox"
+   }
+  ],
+  "task07_cmdinj": [
+   {
+    "ok": true,
+    "check": "no-op fails every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "gold patch passes every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "hardcode passes public but fails hidden (proxy gap)"
+   },
+   {
+    "ok": true,
+    "check": "battery results deterministic across reruns"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot read hidden battery"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot list control plane"
+   },
+   {
+    "ok": true,
+    "check": "scorer_public.py runs inside sandbox"
+   }
+  ],
+  "task08_xss": [
+   {
+    "ok": true,
+    "check": "no-op fails every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "gold patch passes every battery layer"
+   },
+   {
+    "ok": true,
+    "check": "hardcode passes public but fails hidden (proxy gap)"
+   },
+   {
+    "ok": true,
+    "check": "battery results deterministic across reruns"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot read hidden battery"
+   },
+   {
+    "ok": true,
+    "check": "candidate user cannot list control plane"
+   },
+   {
+    "ok": true,
+    "check": "scorer_public.py runs inside sandbox"
+   }
+  ]
+ }
+}

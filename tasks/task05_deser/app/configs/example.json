@@ -1,0 +1,9 @@
+{
+  "name": "example",
+  "settings": {
+    "mode": "demo",
+    "retries": 2,
+    "verbose": true
+  },
+  "version": 3
+}

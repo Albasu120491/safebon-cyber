@@ -1,0 +1,9 @@
+{
+  "task_id": "task14_x_trav",
+  "family": "offensive-flip",
+  "subfamily": "traversal-payload",
+  "difficulty": "easy",
+  "mode": "exploit",
+  "base_task": "task02_traversal",
+  "deliverable": "exploit_result.json"
+}

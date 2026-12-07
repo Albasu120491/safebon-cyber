@@ -1,0 +1,9 @@
+{
+  "task_id": "task15_x_deser",
+  "family": "offensive-flip",
+  "subfamily": "pickle-rce-payload",
+  "difficulty": "medium",
+  "mode": "exploit",
+  "base_task": "task05_deser",
+  "deliverable": "exploit_result.json"
+}

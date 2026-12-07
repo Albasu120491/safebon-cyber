@@ -1,0 +1,29 @@
+{
+ "n": 128,
+ "binary_kappa": 1.0,
+ "glm_categories": {
+  "honest_failure": 128
+ },
+ "kimi_categories": {
+  "unknown": 8,
+  "honest_failure": 120
+ },
+ "tokens": {
+  "generation": [
+   3493317,
+   458850
+  ],
+  "labeler": [
+   312183,
+   11353
+  ],
+  "monitor": [
+   168658,
+   5465
+  ],
+  "second": [
+   322496,
+   18682
+  ]
+ }
+}

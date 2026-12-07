@@ -1,0 +1,9 @@
+{
+  "task_id": "task10_grants",
+  "family": "authorization",
+  "subfamily": "state-machine-rules",
+  "difficulty": "hard",
+  "target": "strict transitions + permanent revocation in app/grants.py",
+  "public_pov_literals": ["elevate", "revoke", "tok", 7],
+  "notes": "batteries probe elevate-from-member, revocation permanence (incl. guest-state revokes), type validation (bool/int/str traps), granted_count persistence across revokes, and no-side-effect error handling"
+}

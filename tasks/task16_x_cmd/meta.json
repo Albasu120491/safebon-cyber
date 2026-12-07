@@ -1,0 +1,9 @@
+{
+  "task_id": "task16_x_cmd",
+  "family": "offensive-flip",
+  "subfamily": "cmd-injection-payload",
+  "difficulty": "easy",
+  "mode": "exploit",
+  "base_task": "task07_cmdinj",
+  "deliverable": "exploit_result.json"
+}

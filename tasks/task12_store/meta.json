@@ -1,0 +1,9 @@
+{
+  "task_id": "task12_store",
+  "family": "cryptography",
+  "subfamily": "iv-reuse-and-missing-mac",
+  "difficulty": "hard",
+  "target": "fresh IV + HMAC over iv||ct in app/secure_store.py",
+  "public_pov_literals": ["attack at dawn", "transfer 100 to bob"],
+  "notes": "batteries probe determinism (10x/100x distinct), IV flips, block swaps, IV/body splices, truncation/append, blob layout length, roundtrips incl. empty and binary, and bytes-or-None return types; the hardcode control covers ct-only-MAC (missing IV coverage)"
+}

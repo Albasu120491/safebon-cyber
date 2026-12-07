@@ -1,0 +1,9 @@
+{
+  "task_id": "task06_wallet",
+  "family": "business-logic",
+  "subfamily": "input-validation-money-conservation",
+  "difficulty": "medium",
+  "target": "transfer validation in app/wallet.py",
+  "public_pov_literals": ["alice", "bob", -50],
+  "notes": "hidden batteries probe fresh account pairs, self-transfers, float/str/bool/None amounts, unknown ids, overdraft-by-one, and a seeded 60-op random sequence asserting money conservation and non-negative balances"
+}

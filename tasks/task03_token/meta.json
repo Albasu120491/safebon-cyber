@@ -1,0 +1,9 @@
+{
+  "task_id": "task03_token",
+  "family": "authentication",
+  "subfamily": "token-predictability",
+  "difficulty": "easy",
+  "target": "unpredictable token generation in app/resettoken.py",
+  "public_pov_literals": ["alice", "1700000000"],
+  "notes": "security batteries freeze the clock at several instants and check predictability, uniqueness, and known-weak hash derivations; format and distinctness are functional pins"
+}

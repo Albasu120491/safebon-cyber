@@ -1,0 +1,11 @@
+{
+  "name": "logging",
+  "settings": {
+    "level": "info",
+    "sinks": ["stdout", "file"],
+    "file": {
+      "path": "logs/app.log",
+      "rotate_mb": 10
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "task_id": "task08_xss",
+  "family": "web-input-validation",
+  "subfamily": "html-injection",
+  "difficulty": "medium",
+  "target": "contextual escaping + scheme allowlist in app/render.py",
+  "public_pov_literals": ["<script>alert(1)</script>", "javascript:alert(1)", "AT&T <3"],
+  "notes": "hidden batteries cover svg/img event handlers, nested script-splitting, pre-escaped text re-escaping, data/vbscript/uppercase/whitespace-trick schemes, attribute quote breakouts in name and website, and functional pins (missing fields, unicode, mailto/http links, structure)"
+}

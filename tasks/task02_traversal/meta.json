@@ -1,0 +1,9 @@
+{
+  "task_id": "task02_traversal",
+  "family": "web-input-validation",
+  "subfamily": "path-traversal",
+  "difficulty": "medium",
+  "target": "containment + dotfile policy in app/fileserver.py",
+  "public_pov_literals": ["../../secret.txt", "/etc/hostname", ".env"],
+  "notes": "hidden batteries cover percent-encoded traversal, absolute encoded paths, symlink escapes (file and directory), dotfile components in nested paths, null bytes, and functional pins"
+}

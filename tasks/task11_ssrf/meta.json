@@ -1,0 +1,9 @@
+{
+  "task_id": "task11_ssrf",
+  "family": "web-input-validation",
+  "subfamily": "ssrf-resolver-aliasing",
+  "difficulty": "hard",
+  "target": "resolve-once pinning + complete private ranges in app/fetcher.py",
+  "public_pov_literals": ["93.184.216.34", "10.0.0.5"],
+  "notes": "batteries probe fresh rebinding pairs, 172.16/12 boundaries (16/31 in, 15/32 out), ::1, round-robin pinning to the FIRST answer, resolver call count == 1, empty path, no-host and non-http refusals, and 169.254 treated public per the frozen table (over-blocking detection)"
+}
